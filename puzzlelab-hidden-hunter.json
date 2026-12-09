@@ -1,12 +1,1 @@
-[
-  {
-    "key": "k1",
-    "promotionCode": "01M97CSGJ9X5KT7BGGK5J25RF4",
-    "reward": 1
-  },
-  {
-    "key": "k2",
-    "promotionCode": "01M97CT6HADKYWQR40GWATQ61F",
-    "reward": 1
-  }
-]
+[{"key":"k1","promotionCode":"01M97CSGJ9X5KT7BGGK5J25RF4","reward":1},{"key":"k2","promotionCode":"01M97CT6HADKYWQR40GWATQ61F","reward":1},{"key":"k3","promotionCode":"01M9CY7AX7HJVCMSEM51BXRH3C","reward":1}]
