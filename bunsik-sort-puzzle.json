@@ -10,49 +10,9 @@
     "reward": 1
   },
   {
-    "key": "k24",
-    "promotionCode": "01M6X6H2APWTQMYH3VF3795E9G",
-    "reward": 2
-  },
-  {
-    "key": "k32",
-    "promotionCode": "01M80MRQCW77GKYNFJQ4EZ91WT",
-    "reward": 1
-  },
-  {
-    "key": "k36",
-    "promotionCode": "01M87TPGBFMH8QZEZ9D80YNCAZ",
-    "reward": 1
-  },
-  {
-    "key": "k37",
-    "promotionCode": "01M8HXQCDVHTMHBB57GQVAPCZ5",
-    "reward": 1
-  },
-  {
-    "key": "k38",
-    "promotionCode": "01M8HXRQY6ENQKJ0P82MMV1GHC",
-    "reward": 1
-  },
-  {
-    "key": "k39",
-    "promotionCode": "01M8HXSSPXQZ19QJK51GH6MVEK",
-    "reward": 1
-  },
-  {
     "key": "k8",
     "promotionCode": "01M6RG91MPT53S4EM8HWF911AA",
     "reward": 1
-  },
-  {
-    "key": "lf3001",
-    "promotionCode": "01M7TDES6MQH3HR8JEBMYJF8VK",
-    "reward": 3
-  },
-  {
-    "key": "lf3002",
-    "promotionCode": "01M7TDFETG16Q4RGXMPNEPZ31X",
-    "reward": 3
   },
   {
     "key": "lf3003",
@@ -80,33 +40,8 @@
     "reward": 3
   },
   {
-    "key": "lf5001",
-    "promotionCode": "01M74TJ6PADKT0RA714FFCJC8Q",
-    "reward": 5
-  },
-  {
     "key": "r3k1",
     "promotionCode": "01M7FWQZ7XFH5YVWQ9CA1K4Z14",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
-    "key": "r3k11",
-    "promotionCode": "01M7QK7M9992B866MAWXQ08VAH",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
-    "key": "r3k12",
-    "promotionCode": "01M7QK87MVYBMC2STQ3XTC0YVM",
     "reward": 1,
     "repeatLimits": {
       "dailyMax": 10,
@@ -167,16 +102,6 @@
   {
     "key": "r3k5",
     "promotionCode": "01M7MR9XM3DVH2FY9PM65FPQRT",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
-    "key": "r3k6",
-    "promotionCode": "01M7MRBJE8KJYY4441A03E9Z9E",
     "reward": 1,
     "repeatLimits": {
       "dailyMax": 10,
