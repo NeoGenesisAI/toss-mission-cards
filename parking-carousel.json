@@ -100,16 +100,6 @@
     "reward": 5
   },
   {
-    "key": "r4k1",
-    "promotionCode": "01M7MR23EQ1D32J6ZE6KW30J79",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
     "key": "r4k10",
     "promotionCode": "01M7MR8B1JNYMMWT8Q5FXQ9D95",
     "reward": 1,
