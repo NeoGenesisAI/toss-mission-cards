@@ -1,1 +1,27 @@
-[{"key":"k1","promotionCode":"01M9AV0S6VDEX2MC3MF98NZDVN","reward":1},{"key":"k2","promotionCode":"01M9AVCG0CCZNTBEG8N88G4VXV","reward":1},{"key":"k3","promotionCode":"01M9AVCXRGBSPEHF2F3AN582TG","reward":1},{"key":"k4","promotionCode":"01M9AVDB150XDX4X8CZYR6B89G","reward":1}]
+[
+  {
+    "key": "k1",
+    "promotionCode": "01M9AV0S6VDEX2MC3MF98NZDVN",
+    "reward": 1
+  },
+  {
+    "key": "k2",
+    "promotionCode": "01M9AVCG0CCZNTBEG8N88G4VXV",
+    "reward": 1
+  },
+  {
+    "key": "k3",
+    "promotionCode": "01M9AVCXRGBSPEHF2F3AN582TG",
+    "reward": 1
+  },
+  {
+    "key": "k4",
+    "promotionCode": "01M9AVDB150XDX4X8CZYR6B89G",
+    "reward": 1
+  },
+  {
+    "key": "k5",
+    "promotionCode": "01M9AVDRVAXYE22VPP8XHRX1NB",
+    "reward": 1
+  }
+]
