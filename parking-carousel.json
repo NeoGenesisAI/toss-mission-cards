@@ -105,16 +105,6 @@
     }
   },
   {
-    "key": "r4k5",
-    "promotionCode": "01M7MR56DFF1NM8ZXM73RWCHNX",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
     "key": "r4k7",
     "promotionCode": "01M7MR6EKKZB40V55D29WQF4VB",
     "reward": 1,
@@ -127,16 +117,6 @@
   {
     "key": "r4k8",
     "promotionCode": "01M7MR72KPZX6T81TERZG515MF",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
-    "key": "r4k9",
-    "promotionCode": "01M7MR7PTFSNF5ETH876DYGTP7",
     "reward": 1,
     "repeatLimits": {
       "dailyMax": 10,

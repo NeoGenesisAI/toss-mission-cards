@@ -15,38 +15,8 @@
     "reward": 3
   },
   {
-    "key": "r3k13",
-    "promotionCode": "01M7QK8W59NCWRNG7TVDZGVK8D",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
-    "key": "r3k15",
-    "promotionCode": "01M7QKADNE1XGEYGRFEZJY2R4K",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
     "key": "r3k3",
     "promotionCode": "01M7FWR7R42C1R1C9J3PESRN5V",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
-    "key": "r3k7",
-    "promotionCode": "01M7MRC0919R843244ZAGMNPKF",
     "reward": 1,
     "repeatLimits": {
       "dailyMax": 10,
