@@ -25,11 +25,6 @@
     "reward": 1
   },
   {
-    "key": "k14",
-    "promotionCode": "01M6SNMRBQ4B8HWF2XJNEHJM06",
-    "reward": 1
-  },
-  {
     "key": "k15",
     "promotionCode": "01M6SNMZ69FZX8VRRWXEFN2QYM",
     "reward": 1
@@ -57,11 +52,6 @@
   {
     "key": "k20",
     "promotionCode": "01M6SNP60D5GVCW8M0G5DTKH0B",
-    "reward": 1
-  },
-  {
-    "key": "k21",
-    "promotionCode": "01M6SNPDATZW923JX55SVXTB2S",
     "reward": 1
   },
   {
@@ -120,26 +110,6 @@
     "reward": 1
   },
   {
-    "key": "r3k1",
-    "promotionCode": "01M7MRAA7XYNWHR42MDMW7A1K2",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
-    "key": "r3k3",
-    "promotionCode": "01M7MRDZ34GJ2KTDX37GMRHTVF",
-    "reward": 1,
-    "repeatLimits": {
-      "dailyMax": 10,
-      "cooldownSec": 60,
-      "personMax": 80
-    }
-  },
-  {
     "key": "r3k4",
     "promotionCode": "01M7MREBPG5TA52Q7PDE96G6X6",
     "reward": 1,
@@ -160,13 +130,28 @@
     }
   },
   {
-    "key": "s1",
-    "promotionCode": "01M6PWX12RCF056APZ5MWTE7PF",
-    "reward": 1
-  },
-  {
     "key": "k32",
     "promotionCode": "01M9KC90DV88BWMVPW85MZ5FP6",
     "reward": 1
+  },
+  {
+    "key": "k33",
+    "promotionCode": "01M9KT38775HXS3XKVBMBDSYEB",
+    "reward": 2
+  },
+  {
+    "key": "k34",
+    "promotionCode": "01M9KT45AYFBMQB55W3GAPA251",
+    "reward": 2
+  },
+  {
+    "key": "k35",
+    "promotionCode": "01M9KT51T7YVT2RGBPB0VRDDEJ",
+    "reward": 2
+  },
+  {
+    "key": "k36",
+    "promotionCode": "01M9KT5N34FWB1Y1R8NJ5XVRZP",
+    "reward": 2
   }
 ]
