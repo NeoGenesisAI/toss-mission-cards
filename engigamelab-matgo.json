@@ -1,52 +1,102 @@
 [
   {
     "key": "r4k1",
-    "promotionCode": "01M9M057XAQXCQQRFTQ9NZ9QYF",
-    "reward": 1
+    "promotionCode": "01MA13Z3VHQNQQGPJ4F1P2GMPA",
+    "reward": 2
   },
   {
     "key": "r4k2",
-    "promotionCode": "01M9M0BP8VWXGQB5AYGN2NET3T",
-    "reward": 1
+    "promotionCode": "01MA13ZHNC2T2KT11PSG5ENHHW",
+    "reward": 2
   },
   {
     "key": "r4k3",
-    "promotionCode": "01M9M0HGHWRGM2QTJ9NCR1H20P",
-    "reward": 1
+    "promotionCode": "01MA1409ACT5MCTRAG1MYYB5RM",
+    "reward": 2
   },
   {
     "key": "r4k4",
-    "promotionCode": "01M9M0JK7A7KG32406F2BM8JCZ",
-    "reward": 1
+    "promotionCode": "01MA140PY7EFD924RPZG8ZCNRS",
+    "reward": 2
   },
   {
     "key": "r4k5",
-    "promotionCode": "01M9M0K1HCFZ7Q4TH3938FEMFV",
-    "reward": 1
+    "promotionCode": "01MA14153FE2Q76M5DE24M2YE0",
+    "reward": 2
   },
   {
     "key": "r4k6",
-    "promotionCode": "01M9M0KGPXP9BTWFWTT3T3H8TW",
-    "reward": 1
+    "promotionCode": "01MA141JSZ8FWFDHSMATA2F5PT",
+    "reward": 2
   },
   {
     "key": "r4k7",
-    "promotionCode": "01M9M0Q5Q7SWAV9X2S1M743XHV",
-    "reward": 1
+    "promotionCode": "01MA14212CNDJHWPHJ878CQPE2",
+    "reward": 2
   },
   {
     "key": "r4k8",
-    "promotionCode": "01M9M0QMPQPC5T3825AG1KV4WH",
-    "reward": 1
+    "promotionCode": "01MA142FEBEKDWASBWNFDT3N8T",
+    "reward": 2
   },
   {
     "key": "r4k9",
-    "promotionCode": "01M9M0R3YASS61YWQVXRWNCCA4",
-    "reward": 1
+    "promotionCode": "01MA142WW92S5PAZBCP2YD07PW",
+    "reward": 2
   },
   {
     "key": "r4k10",
-    "promotionCode": "01M9M0V54DQVJM2YN51F78PH76",
-    "reward": 1
+    "promotionCode": "01MA143AK99BMN10PZ83MPS4T0",
+    "reward": 2
+  },
+  {
+    "key": "r4k11",
+    "promotionCode": "01MA143RRWWVBCTPR4WQ7XRGBH",
+    "reward": 2
+  },
+  {
+    "key": "r4k12",
+    "promotionCode": "01MA14470E7QCFVXSPEANF9YFY",
+    "reward": 2
+  },
+  {
+    "key": "r4k13",
+    "promotionCode": "01MA144MHFRZ5NF5AWFM0AJVPT",
+    "reward": 2
+  },
+  {
+    "key": "r4k14",
+    "promotionCode": "01MA14H9VZHFA4Z04XM14RJ5KG",
+    "reward": 2
+  },
+  {
+    "key": "r4k15",
+    "promotionCode": "01MA14HQJ06S8WPDK62QZH6682",
+    "reward": 2
+  },
+  {
+    "key": "k1",
+    "promotionCode": "01MA14JW1XX6F7FTRW5WGTDF6C",
+    "reward": 2
+  },
+  {
+    "key": "k2",
+    "promotionCode": "01MA14KBM5QPJKV8DYQ0TS0FJY",
+    "reward": 2
+  },
+  {
+    "key": "k3",
+    "promotionCode": "01MA14M5AW72WAN271A2ECRG6Q",
+    "reward": 2
+  },
+  {
+    "key": "k4",
+    "promotionCode": "01MA14N9G0D6T1WAW3SXQMG556",
+    "reward": 2
+  },
+  {
+    "key": "k5",
+    "promotionCode": "01MA14SCVD7X73JYX0N62RDGFA",
+    "reward": 2
   }
 ]
