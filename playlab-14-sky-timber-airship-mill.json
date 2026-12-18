@@ -98,5 +98,25 @@
     "key": "k12",
     "promotionCode": "01MA13FH3RRY2PAXEERWSA93YY",
     "reward": 2
+  },
+  {
+    "key": "k101",
+    "promotionCode": "01MA39TZR8GXYTV40CNPBHJ6X9",
+    "reward": 2
+  },
+  {
+    "key": "k102",
+    "promotionCode": "01MA39V6YQRZ0R15PK8ZP1EPF4",
+    "reward": 2
+  },
+  {
+    "key": "k103",
+    "promotionCode": "01MA39VQKJ82WX7KQ0Z48SJEBW",
+    "reward": 2
+  },
+  {
+    "key": "k104",
+    "promotionCode": "01MA39WBDTFT1DP8SCWFC1K102",
+    "reward": 2
   }
 ]
