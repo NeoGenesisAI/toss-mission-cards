@@ -134,9 +134,8 @@
     "promotionCode": "01M6Z5G15WW8G87FCRTR1V85DE",
     "reward": 1,
     "goal": {
-      "kind": "rounds",
-      "target": 1,
-      "minSeconds": 60
+      "kind": "playtime",
+      "seconds": 60
     }
   },
   {
