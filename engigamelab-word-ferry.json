@@ -93,7 +93,8 @@
     {
       "key": "k26",
       "promotionCode": "01M7FWMWC29C42R0JEKHWAXWT9",
-      "reward": 1
+      "reward": 1,
+      "first60": true
     },
     {
       "key": "k27",
