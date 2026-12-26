@@ -2,7 +2,8 @@
   {
     "key": "k1",
     "promotionCode": "01M7FVZK9ZNNN6M874N17YC7B7",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k10",
