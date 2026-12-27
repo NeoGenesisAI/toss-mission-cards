@@ -43,7 +43,8 @@
   {
     "key": "k17",
     "promotionCode": "01M7DJNXS1EAT41YWTF1WQTHJV",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k18",
@@ -68,7 +69,8 @@
   {
     "key": "k22",
     "promotionCode": "01M7DJT477B0DCM86W9PHB4JR3",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k23",
@@ -78,7 +80,8 @@
   {
     "key": "k24",
     "promotionCode": "01M7DJVQH3RKZZJ8NH6E0T29GP",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k25",
@@ -123,7 +126,8 @@
   {
     "key": "k7",
     "promotionCode": "01M7DJ9544SYEHDHNVRKJ494QW",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "r4k1",
