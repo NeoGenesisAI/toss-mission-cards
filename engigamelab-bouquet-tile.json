@@ -8,12 +8,14 @@
   {
     "key": "k10",
     "promotionCode": "01M79C6X4GZTJPKRHJR78B7V1K",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k11",
     "promotionCode": "01M79C7AHDR4GZXDDPXH7JMVSJ",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k12",
@@ -23,17 +25,20 @@
   {
     "key": "k13",
     "promotionCode": "01M79C820E941MZQRHQP7TTC6K",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k14",
     "promotionCode": "01M79C8FEBT1JZG6N52JZEZ2YD",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k15",
     "promotionCode": "01M79C8X77JCVR3D8N9K143F0W",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k16",
@@ -53,7 +58,8 @@
   {
     "key": "k19",
     "promotionCode": "01M79CAD9V0NMT39PWR5FVPHX3",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k2",
@@ -63,17 +69,20 @@
   {
     "key": "k20",
     "promotionCode": "01M79CAVQZ57650Y3Z2FKT9YYF",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k21",
     "promotionCode": "01M79CB7B3235X2RZGAAK60S7R",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k22",
     "promotionCode": "01M79CBN0JWQV0EKJW21BFQ0VW",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k23",
@@ -93,12 +102,14 @@
   {
     "key": "k26",
     "promotionCode": "01M79CD7A0CTYG8RB70ABADQPK",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k27",
     "promotionCode": "01M79CDJXDXJ7NCHH9FCBDF4Z7",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k28",
@@ -118,17 +129,20 @@
   {
     "key": "k4",
     "promotionCode": "01M79BE1VF8D4HS7QMAR1SGA2A",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k5",
     "promotionCode": "01M79BEXTTHN62T7ZR9JJN1Q3V",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k6",
     "promotionCode": "01M79BFE3FPFPMKEYWRDX5M76C",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k7",
