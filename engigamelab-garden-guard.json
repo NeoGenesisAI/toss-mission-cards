@@ -17,12 +17,14 @@
   {
     "key": "k12",
     "promotionCode": "01M7JJ7T802002YTSPCR86A7J0",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k13",
     "promotionCode": "01M7JJ8W0NTVWPS951E3MYWWNE",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k14",
@@ -32,12 +34,14 @@
   {
     "key": "k15",
     "promotionCode": "01M7JJB10P765DGD1ASXFCTF6F",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k16",
     "promotionCode": "01M7JJC2YJVE68WZFBCA3BK4CF",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k17",
@@ -52,17 +56,20 @@
   {
     "key": "k19",
     "promotionCode": "01M7JJF9RV5EG2064B7NEMZ13H",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k2",
     "promotionCode": "01M7JHVP4WXVQVJH2E2EWMS1EP",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k20",
     "promotionCode": "01M7JJGGH5TB3W9WKXCPVA33AA",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k21",
@@ -82,7 +89,8 @@
   {
     "key": "k24",
     "promotionCode": "01M7JJMPPTV7W345C0XJDKK8H0",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k25",
@@ -113,12 +121,14 @@
   {
     "key": "k3",
     "promotionCode": "01M7JHX5YD00RM2FQ2W147CM60",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k30",
     "promotionCode": "01M7JHTJ0D5BTKF7BSQ7YNRGS6",
-    "reward": 1
+    "reward": 1,
+    "first60": true
   },
   {
     "key": "k4",
