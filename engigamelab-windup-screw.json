@@ -224,5 +224,13 @@
     "key": "k26",
     "promotionCode": "01MAV5MG7WBNXKVQB9XN19BEV1",
     "reward": 3
+  },
+  {
+    "key": "m3k181",
+    "reward": 5,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 180
+    }
   }
 ]
