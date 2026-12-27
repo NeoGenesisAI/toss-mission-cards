@@ -233,5 +233,13 @@
       "seconds": 180
     },
     "promotionCode": "01MAVXSTGNZ893GR6AWCN1J5HC"
+  },
+  {
+    "key": "m3k121",
+    "reward": 5,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 120
+    }
   }
 ]
