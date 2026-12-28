@@ -250,16 +250,6 @@
     }
   },
   {
-    "key": "tm3k122",
-    "promotionCode": "TEST_01MAYET42ZDG6GTV4ZAYTGYRQH",
-    "reward": 5,
-    "goal": {
-      "kind": "playtime",
-      "seconds": 20,
-      "unit": "초"
-    }
-  },
-  {
     "key": "m3k123",
     "promotionCode": "01MAYETYSY85HRV67QW3MRXVCB",
     "reward": 5,
@@ -270,32 +260,12 @@
     }
   },
   {
-    "key": "tm3k123",
-    "promotionCode": "TEST_01MAYETYSY85HRV67QW3MRXVCB",
-    "reward": 5,
-    "goal": {
-      "kind": "playtime",
-      "seconds": 20,
-      "unit": "초"
-    }
-  },
-  {
     "key": "m3k124",
     "promotionCode": "01MAYEVMQZY4BVXGZTQRFSVMAY",
     "reward": 5,
     "goal": {
       "kind": "playtime",
       "seconds": 120,
-      "unit": "초"
-    }
-  },
-  {
-    "key": "tm3k124",
-    "promotionCode": "TEST_01MAYEVMQZY4BVXGZTQRFSVMAY",
-    "reward": 5,
-    "goal": {
-      "kind": "playtime",
-      "seconds": 20,
       "unit": "초"
     }
   }
