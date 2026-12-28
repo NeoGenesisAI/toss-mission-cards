@@ -242,5 +242,50 @@
       "seconds": 120
     },
     "promotionCode": "01MAWGRTRG57WKKVEWR700K11K"
+  },
+  {
+    "key": "k47",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k41",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k45",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k40",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k44",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k43",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k46",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k38",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k42",
+    "reward": 1,
+    "first60": true
   }
 ]
