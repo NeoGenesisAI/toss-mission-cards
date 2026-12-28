@@ -278,15 +278,5 @@
       "seconds": 120,
       "unit": "초"
     }
-  },
-  {
-    "key": "tm3k125",
-    "promotionCode": "TEST_01MAYG0AWDXXFFZ43W15KQ6Q8V",
-    "reward": 5,
-    "goal": {
-      "kind": "playtime",
-      "seconds": 20,
-      "unit": "초"
-    }
   }
 ]
