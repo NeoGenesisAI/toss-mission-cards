@@ -218,5 +218,45 @@
       "seconds": 120,
       "unit": "초"
     }
+  },
+  {
+    "key": "m3k181",
+    "promotionCode": "01MAY74M0R75Z3R2YQJW4797NJ",
+    "reward": 5,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 180,
+      "unit": "초"
+    }
+  },
+  {
+    "key": "tm3k181",
+    "promotionCode": "TEST_01MAY74M0R75Z3R2YQJW4797NJ",
+    "reward": 5,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 20,
+      "unit": "초"
+    }
+  },
+  {
+    "key": "m3k131",
+    "promotionCode": "01MAY75KRBAQ9QVSJA8T4CZRD5",
+    "reward": 10,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 120,
+      "unit": "초"
+    }
+  },
+  {
+    "key": "tm3k131",
+    "promotionCode": "TEST_01MAY75KRBAQ9QVSJA8T4CZRD5",
+    "reward": 10,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 20,
+      "unit": "초"
+    }
   }
 ]
