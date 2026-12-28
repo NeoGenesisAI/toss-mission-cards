@@ -208,5 +208,25 @@
     "key": "k97",
     "promotionCode": "01MAGCXJ2SFD7B4HYJRDE31233",
     "reward": 3
+  },
+  {
+    "key": "m3k121",
+    "promotionCode": "01MAY5CPXDG568B8G7A8825CQX",
+    "reward": 5,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 120,
+      "unit": "초"
+    }
+  },
+  {
+    "key": "tm3k121",
+    "promotionCode": "TEST_01MAY5CPXDG568B8G7A8825CQX",
+    "reward": 5,
+    "goal": {
+      "kind": "playtime",
+      "seconds": 20,
+      "unit": "초"
+    }
   }
 ]
