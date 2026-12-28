@@ -181,6 +181,16 @@
       "key": "k30",
       "promotionCode": "01MASWAAMSQEZD75P34SV2XCJM",
       "reward": 5
+    },
+    {
+      "key": "k47",
+      "reward": 1,
+      "first60": true
+    },
+    {
+      "key": "k48",
+      "reward": 1,
+      "first60": true
     }
   ]
 }

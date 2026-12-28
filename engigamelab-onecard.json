@@ -143,5 +143,50 @@
     "key": "r2k4",
     "promotionCode": "01MA3AFXK18GHFE3DJM0Y7YMDX",
     "reward": 2
+  },
+  {
+    "key": "k20",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k21",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k22",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k23",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k24",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k25",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k26",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k27",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k28",
+    "reward": 1,
+    "first60": true
   }
 ]
