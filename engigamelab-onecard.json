@@ -122,7 +122,8 @@
   {
     "key": "r3k15",
     "promotionCode": "01MA12DT5MNZ1A319EK1GXBJH0",
-    "reward": 3
+    "reward": 3,
+    "first60": true
   },
   {
     "key": "r2k1",
