@@ -353,5 +353,10 @@
     "key": "k96",
     "reward": 3,
     "first60": true
+  },
+  {
+    "key": "k97",
+    "reward": 1,
+    "first60": true
   }
 ]
