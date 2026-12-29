@@ -232,5 +232,35 @@
     "reward": 1,
     "first60": true,
     "promotionCode": "01MAZ01JG3XD30T8659AC4Q1R2"
+  },
+  {
+    "key": "k47",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k48",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k49",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k50",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k51",
+    "reward": 1,
+    "first60": true
+  },
+  {
+    "key": "k52",
+    "reward": 1,
+    "first60": true
   }
 ]
